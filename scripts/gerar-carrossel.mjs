@@ -165,6 +165,84 @@ function removerGeoDoTexto(texto) {
 // qualidade. Para esses, conteúdo próprio do carrossel, escrito do zero
 // sem citar nenhum lugar.
 const SECOES_OVERRIDE = {
+  "vender-marmitas-em-campinas-no-jardim-londres-como-comecar-com-15-potes-por-semana": [
+    {
+      titulo: "Por que só 15 potes",
+      corpo: "Cabem no freezer de uma geladeira comum e numa compra de cerca de R$ 150. São 3 clientes com plano de 5 marmitas, e, se algo der errado, o prejuízo é pequeno.",
+    },
+    {
+      titulo: "Três pratos bastam",
+      corpo: "Cinco potes de cada: frango grelhado com arroz e feijão, carne moída com purê e escondidinho de mandioca. Ingredientes parecidos reduzem compra e desperdício.",
+    },
+    {
+      titulo: "Quanto cobrar",
+      corpo: "Com custo médio de R$ 9 por pote e venda de R$ 20 a R$ 22, os 15 potes deixam cerca de R$ 165 de lucro bruto por semana.",
+    },
+    {
+      titulo: "Os 3 primeiros clientes",
+      corpo: "Entregue 5 potes de amostra para vizinhos e comerciantes e peça uma opinião sincera. Na semana seguinte, ofereça o plano de 5 potes com entrega grátis.",
+    },
+    {
+      titulo: "Um domingo organizado",
+      corpo: "8h: arroz, feijão e purê. 9h: frango e carne moída. 10h: montagem com etiqueta. 11h: potes no freezer e cozinha limpa.",
+    },
+    {
+      titulo: "Quando aumentar",
+      corpo: "Só quando sobrar pedido por 3 semanas seguidas. O próximo passo é 25 potes, ainda com 3 pratos. Freezer horizontal, só depois de 40.",
+    },
+  ],
+  "vender-marmitas-em-campinas-na-nova-aparecida-como-organizar-a-entrega-sem-gastar-muito-combustivel": [
+    {
+      titulo: "Quanto a entrega pesa",
+      corpo: "Cinco saídas de 15 km gastam cerca de 7,5 litros por semana. Uma saída de 25 km gasta 2,5 litros. A diferença fica perto de R$ 120 por mês.",
+    },
+    {
+      titulo: "Entregue em dia fixo",
+      corpo: "Marmita congelada pode chegar toda de uma vez. Feche os pedidos na sexta, produza no sábado e entregue no domingo à tarde ou na segunda.",
+    },
+    {
+      titulo: "Monte a rota circular",
+      corpo: "Liste os endereços, agrupe ruas vizinhas, comece pelo mais longe e venha voltando para casa. Assim você passa por cada rua uma única vez.",
+    },
+    {
+      titulo: "Crie um ponto de retirada",
+      corpo: "Pode ser sua casa ou um comércio parceiro, como uma padaria. Ofereça R$ 2 de desconto por pote para quem retira.",
+    },
+    {
+      titulo: "Taxa por distância",
+      corpo: "Até 2 km, grátis a partir de 5 potes. De 2 a 5 km, R$ 5. Acima disso, R$ 8 a R$ 10, ou só em pedidos maiores.",
+    },
+    {
+      titulo: "Sacolas na ordem da rota",
+      corpo: "Separe as bolsas térmicas na ordem de entrega antes de sair. Cada parada fica mais curta e ninguém procura pedido no porta-malas.",
+    },
+  ],
+  "marmitas-em-campinas-no-jardim-indianopolis-como-organizar-a-semana-de-marmita-fit-para-quem-trabalha-fora": [
+    {
+      titulo: "2 horas para 5 almoços",
+      corpo: "20 minutos de corte e tempero, 60 de forno e fogão ao mesmo tempo, 20 de montagem e 20 de limpeza.",
+    },
+    {
+      titulo: "O que cozinhar no domingo",
+      corpo: "800 g de frango ou tilápia, 2 xícaras de arroz, 1 kg de abóbora em cubos e 500 g de vagem ou brócolis. Frango e abóbora vão na mesma assadeira.",
+    },
+    {
+      titulo: "Geladeira ou freezer?",
+      corpo: "Segunda, terça e quarta ficam na geladeira. Quinta e sexta vão para o freezer e descem para a geladeira na quarta à noite.",
+    },
+    {
+      titulo: "Como levar no calor",
+      corpo: "Use bolsa térmica com gelo reutilizável e guarde na geladeira do trabalho assim que chegar. Fora da refrigeração, não passe de 2 horas.",
+    },
+    {
+      titulo: "Quanto custa a semana",
+      corpo: "Cada pote sai por cerca de R$ 9 a R$ 11. A semana completa fica entre R$ 45 e R$ 55, bem menos do que comer fora todo dia.",
+    },
+    {
+      titulo: "Como não enjoar",
+      corpo: "Troque a proteína a cada semana, mude o tempero e alterne arroz, batata-doce e mandioca. O roteiro continua o mesmo.",
+    },
+  ],
   "kafta-de-frango-no-forno-na-marmita-fit-como-fazer-12-espetinhos-para-a-semana": [
     {
       titulo: "O que vai na kafta",
