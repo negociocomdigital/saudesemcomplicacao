@@ -165,6 +165,58 @@ function removerGeoDoTexto(texto) {
 // qualidade. Para esses, conteúdo próprio do carrossel, escrito do zero
 // sem citar nenhum lugar.
 const SECOES_OVERRIDE = {
+  "vender-marmitas-em-campinas-no-jardim-capivari-como-montar-o-kit-de-jantar-para-quem-chega-tarde": [
+    {
+      titulo: "Por que vender jantar",
+      corpo: "O almoço já tem muita concorrência: restaurante, refeitório e vale-refeição. À noite, a pessoa está cansada, com fome e sem nada pronto. É aí que o kit resolve.",
+    },
+    {
+      titulo: "O que vai no kit",
+      corpo: "Quatro potes, de segunda a quinta: caldo de mandioca com carne, frango desfiado com purê, carne moída com legumes e sopa de feijão com macarrão.",
+    },
+    {
+      titulo: "Porção de jantar",
+      corpo: "Use de 350 a 400 g, um pouco menos que no almoço. Pratos úmidos e macios esquentam por igual e ficam prontos em cerca de 5 minutos.",
+    },
+    {
+      titulo: "Quanto cobrar",
+      corpo: "Com custo de R$ 10 por pote e venda de R$ 20, o kit sai por R$ 80 e deixa R$ 40. Dez clientes por semana somam R$ 400 de lucro bruto.",
+    },
+    {
+      titulo: "Entregue à noite",
+      corpo: "Quem compra jantar não está em casa às 11h. Escolha uma janela fixa, como segunda das 19h às 20h30, e feche os pedidos na sexta.",
+    },
+    {
+      titulo: "Os 10 primeiros clientes",
+      corpo: "Fale com vizinhos, comércios que fecham tarde e grupos de moradores. Ofereça primeiro um kit de 2 jantares, para a pessoa provar sem compromisso.",
+    },
+  ],
+  "marmitas-em-campinas-na-cidade-jardim-como-fazer-8-marmitas-fit-em-casa-com-duas-assadeiras": [
+    {
+      titulo: "O que vai nas assadeiras",
+      corpo: "Na primeira, 1,2 kg de sobrecoxa sem osso em cubos. Na segunda, 1 kg de batata e 500 g de cenoura. O brócolis entra só no fim.",
+    },
+    {
+      titulo: "A ordem do forno",
+      corpo: "Batata e cenoura entram primeiro, a 200 °C. O frango entra 10 minutos depois. O brócolis vai por último, nos 10 minutos finais.",
+    },
+    {
+      titulo: "Não amontoe a comida",
+      corpo: "Tudo precisa ficar em uma camada só. Comida empilhada solta vapor e cozinha em vez de dourar. Troque as assadeiras de altura na metade do tempo.",
+    },
+    {
+      titulo: "1h30 do começo ao fim",
+      corpo: "25 minutos de corte e tempero, 45 de forno e 20 para montar e limpar. O arroz cozinha enquanto o forno trabalha.",
+    },
+    {
+      titulo: "Geladeira ou freezer?",
+      corpo: "Quatro potes na geladeira, para até 4 dias. Os outros quatro vão para o freezer e descem para a geladeira na noite anterior.",
+    },
+    {
+      titulo: "Dois sabores, um preparo",
+      corpo: "Tempere metade do frango com limão e ervas e a outra metade com páprica e alho. O trabalho é o mesmo, e a semana não fica repetida.",
+    },
+  ],
   "vender-marmitas-em-campinas-no-jardim-londres-como-comecar-com-15-potes-por-semana": [
     {
       titulo: "Por que só 15 potes",
