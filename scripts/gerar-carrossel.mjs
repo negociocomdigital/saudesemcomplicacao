@@ -165,6 +165,58 @@ function removerGeoDoTexto(texto) {
 // qualidade. Para esses, conteúdo próprio do carrossel, escrito do zero
 // sem citar nenhum lugar.
 const SECOES_OVERRIDE = {
+  "marmitas-em-campinas-no-jardim-miriam-como-trocar-potes-com-uma-vizinha-e-variar-o-almoco": [
+    {
+      titulo: "Como funciona a troca",
+      corpo: "Você faz 10 potes de um prato, sua vizinha faz 10 de outro, e cada uma troca 5. As duas ficam com 10 refeições e 2 sabores, cozinhando uma receita só.",
+    },
+    {
+      titulo: "Combine antes de começar",
+      corpo: "Porção de 120 g de proteína, custo máximo por pote, alimentos proibidos, tamanho do pote e o dia da troca. Escreva tudo em uma mensagem só.",
+    },
+    {
+      titulo: "Pratos que combinam",
+      corpo: "Carne moída com purê e frango com abóbora. Escondidinho de mandioca e almôndega ao molho. Evite salada crua, maionese e fritura.",
+    },
+    {
+      titulo: "Divida o custo",
+      corpo: "Com teto de R$ 10 por pote, cada lado gasta até R$ 100. Se um prato sair mais caro, acertem a diferença ou revezem na semana seguinte.",
+    },
+    {
+      titulo: "Cuidados de higiene",
+      corpo: "Tábua de carne crua separada, comida pronta no máximo 2 horas fora da geladeira e etiqueta com data e ingredientes. Quem estiver doente pula a semana.",
+    },
+    {
+      titulo: "Comece com 2 potes",
+      corpo: "Faça um teste pequeno neste fim de semana. Se os gostos combinarem, passem para 5 potes. Deixe 4 na geladeira e o restante no freezer.",
+    },
+  ],
+  "vender-marmitas-em-campinas-na-vila-31-de-marco-como-montar-o-almoco-de-sabado-por-encomenda": [
+    {
+      titulo: "Por que vender no sábado",
+      corpo: "A família está em casa e sem vontade de cozinhar. Em vez de uma marmita, cada casa pede três ou quatro. Vinte potes podem ser só 6 ou 7 entregas.",
+    },
+    {
+      titulo: "Um prato por semana",
+      corpo: "Frango assado com farofa, costelinha com mandioca, lasanha e feijoada. Quatro pratos resolvem o mês e simplificam a compra.",
+    },
+    {
+      titulo: "Pedidos até quinta",
+      corpo: "Segunda: envie o prato e o preço. Quarta: mande um lembrete. Quinta, às 20h: feche a lista. Sem Pix, a marmita não entra na produção.",
+    },
+    {
+      titulo: "Quanto sobra",
+      corpo: "Com custo de R$ 11 e venda a R$ 24, sobram R$ 13 por marmita. Em 20 unidades, são R$ 260 por sábado, ou R$ 1.040 em quatro.",
+    },
+    {
+      titulo: "Combo para a família",
+      corpo: "Quatro marmitas por R$ 90 garantem uma entrega cheia. Outra saída é a travessa de lasanha de 1,5 kg por R$ 85, para 4 pessoas.",
+    },
+    {
+      titulo: "Entregue tudo quente",
+      corpo: "Monte por último o que sai por último, use caixa térmica forrada e leve salada e vinagrete em potes frios. Rota de mais de 1 hora pede duas saídas.",
+    },
+  ],
   "vender-marmitas-em-campinas-no-jardim-capivari-como-montar-o-kit-de-jantar-para-quem-chega-tarde": [
     {
       titulo: "Por que vender jantar",
